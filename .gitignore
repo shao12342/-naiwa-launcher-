@@ -1,0 +1,18 @@
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+
+# 本地运行时数据（个人启动项、位置、日志），不上传
+data/
+
+# 打包产生的中间目录
+build/
+dist/
+*.spec
+
+# 编辑器 / 系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

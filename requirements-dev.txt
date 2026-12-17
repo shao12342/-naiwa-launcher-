@@ -1,0 +1,3 @@
+# 只在「改代码 / 重新打包」时需要，跑 exe 不需要装任何东西
+-r requirements.txt
+pyinstaller>=6.22
